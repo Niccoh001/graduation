@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>🎓 Ngari Nicholus Kiige Graduation</title>
+  <link rel="stylesheet" href="styless.css" />
+</head>
+<body>
+  <!-- 🎉 Welcome Section -->
+  <section class="hero scroll-effect">
+    <div class="container">
+      <h1>🎉 Welcome to Ngari Nicholus Kiige's Graduation Celebration 🎓</h1>
+      <p>🎓 Bachelor of Science in Information Science (Specialist in ICT) 💻</p>
+      <p>🏫 Mount Kenya University</p>
+    </div>
+  </section>
+
+  <!-- 👨‍💻 About Me -->
+  <section class="about scroll-effect">
+    <div class="container">
+      <h2>👨‍💻 About Me</h2>
+      <p>I am Ngari Nicholus Kiige, a passionate tech enthusiast and now a proud graduate from Mount Kenya University. My academic journey has been full of challenges, growth 🌱, and memorable milestones 🏅. This degree represents more than education—it symbolizes hard work, vision 🔭, and the relentless support of my loved ones ❤️.</p>
+    </div>
+  </section>
+
+  <!-- 📘 Degree Explained -->
+  <section class="degree scroll-effect">
+    <div class="container">
+      <h2>📘 About My Degree</h2>
+      <p>Bachelor of Science in Information Science with a specialization in Information and Communication Technology combines the disciplines of data management, IT systems, and digital communication . It equips students with the ability to manage, secure , and deliver information effectively across platforms and institutions.</p>
+    </div>
+  </section>
+
+  <!-- 💼 Career Opportunities -->
+  <section class="careers scroll-effect">
+    <div class="container">
+      <h2>💼 Career Opportunities</h2>
+      <ul>
+        <li>🖥️ ICT Officer</li>
+        <li>🔌 Network Administrator</li>
+        <li>🌐 Web Developer</li>
+        <li>📊 Data Analyst</li>
+        <li>📁 Information Systems Specialist</li>
+        <li>🧠 IT Consultant</li>
+        <li>🛠️ System Support Specialist</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 🏢 Employment Areas -->
+  <section class="employment scroll-effect">
+    <div class="container">
+      <h2>🏢 Where I Can Work</h2>
+      <ul>
+        <li>📶 Safaricom</li>
+        <li>📱 Airtel Kenya</li>
+        <li>🏛️ Ministry of ICT</li>
+        <li>💰 Kenya Revenue Authority</li>
+        <li>🏦 Banks and Financial Institutions</li>
+        <li>🤝 NGOs</li>
+        <li>🚀 Tech Startups</li>
+        <li>🎓 Schools and Universities</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 📸 Graduation Moments -->
+  <section class="photos scroll-effect">
+    <div class="container">
+      <h2>📸 Graduation Moments</h2>
+      <img src="grad1.jpg" alt="Graduation moment 1" style="width:100%;max-width:500px;border-radius:10px;margin:10px auto;display:block;">
+      <!-- Add more images below if needed -->
+    </div>
+  </section>
+
+  <!-- ✨ Fun Facts -->
+  <section class="funfacts scroll-effect">
+    <div class="container">
+      <h2>✨ Fun Facts About My Journey</h2>
+      <ul>
+        <li>🎓 Graduated with First Class Honours!</li>
+        <li>💻 Built my first website in Year 2</li>
+        <li>📚 Loved learning about cybersecurity </li>
+        <li>🏆 Represented class in a tech innovation contest</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 📝 Message Board -->
+  <section class="guestbook scroll-effect">
+    <div class="container">
+      <h2>📝 Leave Me a Message</h2>
+      <form action="https://formsubmit.co/youremail@example.com" method="POST">
+        <input type="text" name="name" placeholder="Your Name" required><br>
+        <textarea name="message" placeholder="Write your message..." required></textarea><br>
+        <button type="submit">Send</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- 🌐 Contact Section -->
+  <section class="contact scroll-effect">
+    <div class="container">
+      <h2>🌐 Let's Stay Connected</h2>
+      <p>📧 Email: <a href="mailto:yourname@example.com">ngarinicholus12@gmail.com</a></p>
+      <p>🔗 LinkedIn: <a href="https://linkedin.com/in/yourprofile" target="_blank">linkedin.com/in/yourprofile</a></p>
+    </div>
+  </section>
+
+  <!-- 🎉 Bonus: Alert on Load -->
+  <script>
+    window.onload = function () {
+      alert("🎉 Welcome to my Graduation Website! Let's celebrate together!");
+    };
+  </script>
+  <!-- 🙏 Thank You Note -->
+  <section class="thankyou scroll-effect">
+    <div class="container">
+      <h2>🙏 Thank You</h2>
+      <p>To my dearest parents , family , friends , mentors, and every soul that walked this path with me—thank you ❤️. This journey would not be complete without your support, encouragement , your prayers 🙏, and your unwavering belief in me 🌟. To my late grandmother 🕊️, I carry your strength every day. To Mount Kenya University  and every lecturer who shaped my mind 🧠—thank you. This success belongs to us all 🏆.</p>
+    </div>
+  </section>
+<script>
+  const scrollElements = document.querySelectorAll('.scroll-effect');
+
+  const scrollInView = (el) => {
+    const rect = el.getBoundingClientRect();
+    return (
+      rect.top <= (window.innerHeight || document.documentElement.clientHeight) - 100
+    );
+  };
+
+  const handleScroll = () => {
+    scrollElements.forEach((el) => {
+      if (scrollInView(el)) {
+        el.classList.add('visible');
+      }
+    });
+  };
+
+  window.addEventListener('scroll', handleScroll);
+  window.addEventListener('load', handleScroll);
+</script>
+
+</body>
+</html>

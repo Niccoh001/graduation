@@ -1,0 +1,449 @@
+/* General Styles */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f4f9;
+  color: #333;
+  line-height: 1.6;
+}
+
+.container {
+  width: 90%;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 40px 0;
+}
+
+h1, h2 {
+  text-align: center;
+  color: #004080;
+}
+
+ul {
+  list-style: none;
+  padding-left: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 10px;
+}
+
+li {
+  background-color: #ffffff;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+/* Section Styles */
+.hero {
+  background-color: #fff8e1;
+  color: #004080;
+  padding: 80px 0;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 2.5em;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 1.2em;
+}
+
+.about, .degree, .careers, .employment, .thankyou {
+  background-color: #fff8e1;
+  margin: 30px 0;
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.thankyou p {
+  font-style: italic;
+  font-size: 1.1em;
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  h1 {
+    font-size: 1.8em;
+  }
+
+  .container {
+    padding: 20px;
+  }
+  /* Graduation Moments (Photos) */
+.photos {
+  background-color: #e0f7fa;
+  margin: 30px 0;
+  padding: 40px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.photos img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  margin-top: 20px;
+}
+
+/* Fun Facts Section */
+.funfacts {
+  background-color: #fce4ec;
+  margin: 30px 0;
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.funfacts ul {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.funfacts li {
+  background-color: #fff;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+  font-weight: bold;
+  color: #880e4f;
+}
+
+/* Message Board (Guestbook) */
+.guestbook {
+  background-color: #ede7f6;
+  margin: 30px 0;
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.guestbook form {
+  display: flex;
+  flex-direction: column;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.guestbook input,
+.guestbook textarea {
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1em;
+  resize: vertical;
+}
+
+.guestbook button {
+  background-color: #4a148c;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1em;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.guestbook button:hover {
+  background-color: #6a1b9a;
+}
+
+/* Contact Section */
+.contact {
+  background-color: #fff3e0;
+  margin: 30px 0;
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.contact a {
+  color: #004080;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.contact a:hover {
+  text-decoration: underline;
+}
+/* Graduation Moments (Photos) */
+.photos {
+  background-color: #fff8e1;
+  margin: 30px 0;
+  padding: 40px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.photos h2 {
+  color: #004080;
+}
+
+.photos img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  margin-top: 20px;
+}
+
+/* Fun Facts Section */
+.funfacts {
+  background-color: #fff8e1;
+  margin: 30px 0;
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.funfacts h2 {
+  color: #004080;
+  text-align: center;
+}
+
+.funfacts ul {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding-left: 0;
+  list-style: none;
+}
+
+.funfacts li {
+  background-color: #ffffff;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+  font-weight: bold;
+  color: #333;
+  text-align: center;
+}
+
+/* Message Board (Guestbook) */
+.guestbook {
+  background-color: #fff8e1;
+  margin: 30px 0;
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.guestbook h2 {
+  color: #004080;
+  text-align: center;
+}
+
+.guestbook form {
+  display: flex;
+  flex-direction: column;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.guestbook input,
+.guestbook textarea {
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1em;
+  resize: vertical;
+  font-family: inherit;
+}
+
+.guestbook button {
+  background-color: #004080;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1em;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.guestbook button:hover {
+  background-color: #0059b3;
+}
+
+/* Contact Section */
+.contact {
+  background-color: #fff8e1;
+  margin: 30px 0;
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.contact h2 {
+  color: #004080;
+}
+
+.contact p {
+  font-size: 1.1em;
+  margin: 10px 0;
+}
+
+.contact a {
+  color: #004080;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.contact a:hover {
+  text-decoration: underline;
+}
+/* Graduation Moments (Photos) */
+.photos {
+  background-color: #fff8e1;
+  margin: 30px 0;
+  padding: 40px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.photos h2 {
+  color: #004080;
+}
+
+.photos img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  margin-top: 20px;
+}
+
+/* Fun Facts Section */
+.funfacts {
+  background-color: #fff8e1;
+  margin: 30px 0;
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.funfacts h2 {
+  color: #004080;
+  text-align: center;
+}
+
+.funfacts ul {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding-left: 0;
+  list-style: none;
+}
+
+.funfacts li {
+  background-color: #ffffff;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+  font-weight: bold;
+  color: #333;
+  text-align: center;
+}
+
+/* Message Board (Guestbook) */
+.guestbook {
+  background-color: #fff8e1;
+  margin: 30px 0;
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.guestbook h2 {
+  color: #004080;
+  text-align: center;
+}
+
+.guestbook form {
+  display: flex;
+  flex-direction: column;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.guestbook input,
+.guestbook textarea {
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1em;
+  resize: vertical;
+  font-family: inherit;
+}
+
+.guestbook button {
+  background-color: #004080;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1em;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.guestbook button:hover {
+  background-color: #0059b3;
+}
+
+/* Contact Section */
+.contact {
+  background-color: #fff8e1;
+  margin: 30px 0;
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.contact h2 {
+  color: #004080;
+}
+
+.contact p {
+  font-size: 1.1em;
+  margin: 10px 0;
+}
+
+.contact a {
+  color: #004080;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.contact a:hover {
+  text-decoration: underline;
+}
+.scroll-effect {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.scroll-effect.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+}
